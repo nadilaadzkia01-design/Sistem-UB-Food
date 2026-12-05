@@ -6,7 +6,7 @@ import * as readline from "readline";
 
 // ===================== TIPE DATA =====================
 type Status = "Menunggu" | "Diproses" | "Siap Diambil" | "Selesai";
-type Metode = "QRIS" | "Kupon";
+type Metode = "QRIS" | "Kupon" | "Tunai";
 
 interface Menu {
   kode: number;
