@@ -49,7 +49,7 @@ const daftarMenu: Menu[] = [
 ];
 
 const urutanStatus: Status[] = ["Menunggu", "Diproses", "Siap Diambil", "Selesai"];
-const daftarMetode: Metode[] = ["QRIS", "Kupon", "Tunai"];
+const daftarMetode: Metode[] = ["QRIS", "Kupon"];
 
 const semuaPesanan: Pesanan[] = []; // Array untuk menyimpan pesanan
 const pesananPerNomor = new Map<string, Pesanan>(); // Map untuk mencari pesanan lewat nomor
