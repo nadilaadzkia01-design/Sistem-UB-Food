@@ -1,6 +1,8 @@
 // Program Pre-Order Makanan - Kedai Jakarta 48
 // Dijalankan lewat terminal. Alur program mengikuti flowchart pada laporan.
 //halo
+//test 
+//haloooo
 
 import * as readline from "readline";
 
@@ -37,9 +39,9 @@ interface Pesanan {
 // ===================== DATA AWAL =====================
 // Kedai punya 10 menu makanan dengan harga Rp13.000 - Rp25.000
 const daftarMenu: Menu[] = [
-  { kode: 1, nama: "Nasi Ayam Goreng", harga: 20000, stok: 10 },
-  { kode: 2, nama: "Nasi Ayam Bakar", harga: 22000, stok: 8 },
-  { kode: 3, nama: "Nasi Telur Dadar", harga: 13000, stok: 12 },
+  { kode: 1, nama: "Soto Betawi", harga: 25000, stok: 10 },
+  { kode: 2, nama: "Soto Mie Bogor", harga: 15000, stok: 8 },
+  { kode: 3, nama: "Laksa Ayam Betawi", harga: 17000, stok: 12 },
   { kode: 4, nama: "Nasi Soto Ayam", harga: 18000, stok: 10 },
   { kode: 5, nama: "Nasi Rawon", harga: 25000, stok: 6 },
   { kode: 6, nama: "Nasi Pecel", harga: 14000, stok: 10 },
