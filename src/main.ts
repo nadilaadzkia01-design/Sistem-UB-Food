@@ -1,7 +1,7 @@
 // Program Pre-Order Makanan - Kedai Jakarta 48
 // Dijalankan lewat terminal. Alur program mengikuti flowchart pada laporan.
 //halo
-//test 
+//tests
 //haloooo
 
 import * as readline from "readline";
@@ -42,13 +42,13 @@ const daftarMenu: Menu[] = [
   { kode: 1, nama: "Soto Betawi", harga: 25000, stok: 10 },
   { kode: 2, nama: "Soto Mie Bogor", harga: 15000, stok: 8 },
   { kode: 3, nama: "Laksa Ayam Betawi", harga: 17000, stok: 12 },
-  { kode: 4, nama: "Nasi Soto Ayam", harga: 18000, stok: 10 },
-  { kode: 5, nama: "Nasi Rawon", harga: 25000, stok: 6 },
-  { kode: 6, nama: "Nasi Pecel", harga: 14000, stok: 10 },
-  { kode: 7, nama: "Nasi Rames", harga: 16000, stok: 10 },
-  { kode: 8, nama: "Mie Goreng", harga: 15000, stok: 8 },
-  { kode: 9, nama: "Nasi Goreng", harga: 17000, stok: 8 },
-  { kode: 10, nama: "Lele Goreng + Nasi", harga: 19000, stok: 5 },
+  { kode: 4, nama: "Gado-gado Biasa", harga: 14000, stok: 10 },
+  { kode: 5, nama: "Gado-gado Telur", harga: 17000, stok: 6 },
+  { kode: 6, nama: "Ketoprak Biasa", harga: 13000, stok: 10 },
+  { kode: 7, nama: "Ketoprak Telur", harga: 16000, stok: 10 },
+  { kode: 8, nama: "Nasi Gonjes Daging", harga: 19000, stok: 8 },
+  { kode: 9, nama: "Nasi Gonjes Ayam", harga: 18000, stok: 8 },
+  { kode: 10, nama: "Nasi Gonjes Cumi", harga: 18000, stok: 5 },
 ];
 
 const urutanStatus: Status[] = ["Menunggu", "Diproses", "Siap Diambil", "Selesai"];
