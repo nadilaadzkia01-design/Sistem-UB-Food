@@ -1,0 +1,41 @@
+==============================================
+   PRE-ORDER KEDAI JAKARTA 48 (06.00 - 15.00)
+==============================================
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 1
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 1
+
+=== DAFTAR MENU ===
+Kode  Menu                    Harga       Stok
+1     Nasi Ayam Goreng        Rp20.000    10
+2     Nasi Ayam Bakar         Rp22.000    8
+3     Nasi Telur Dadar        Rp13.000    12
+4     Nasi Soto Ayam          Rp18.000    10
+5     Nasi Rawon              Rp25.000    6
+6     Nasi Pecel              Rp14.000    10
+7     Nasi Rames              Rp16.000    10
+8     Mie Goreng              Rp15.000    8
+9     Nasi Goreng             Rp17.000    8
+10    Lele Goreng + Nasi      Rp19.000    5
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 0
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 0
+Terima kasih, sampai jumpa.

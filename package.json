@@ -1,0 +1,17 @@
+{
+  "name": "jakarta48-preorder",
+  "version": "1.0.0",
+  "description": "Program konsol pre-order makanan untuk Kedai Jakarta 48 (TypeScript)",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "build": "tsc",
+    "run:build": "node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

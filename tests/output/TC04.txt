@@ -1,0 +1,93 @@
+==============================================
+   PRE-ORDER KEDAI JAKARTA 48 (06.00 - 15.00)
+==============================================
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 1
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 2
+
+=== BUAT PESANAN ===
+Nama pelanggan: 
+Nama wajib diisi.
+Nama pelanggan: Winda
+Kode menu (1-10): 99
+Kode menu tidak valid.
+Kode menu (1-10): 10
+Jumlah porsi (1-5): 9
+Jumlah porsi tidak valid (harus 1 sampai 5).
+Jumlah porsi (1-5): 5
+Ditambahkan: Lele Goreng + Nasi x5 = Rp95.000
+Tambah menu lain? (y/n): n
+Diambil berapa menit lagi (10-120): 5
+Waktu pengambilan harus 10 sampai 120 menit.
+Diambil berapa menit lagi (10-120): 30
+Metode bayar (1 QRIS, 2 Kupon, 3 Tunai): 7
+Pilihan metode tidak valid.
+Metode bayar (1 QRIS, 2 Kupon, 3 Tunai): 1
+
+Pesanan berhasil dibuat.
+------------------------------------------------------------
+NOTA PESANAN - KEDAI JAKARTA 48
+------------------------------------------------------------
+No. Pesanan   : 051226-01
+Pelanggan     : Winda
+Diambil dalam : 30 menit
+  Lele Goreng + Nasi x5 @Rp19.000 = Rp95.000
+Total bayar   : Rp95.000
+Metode bayar  : QRIS
+Status bayar  : Lunas
+Status pesanan: Menunggu
+------------------------------------------------------------
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 2
+
+=== BUAT PESANAN ===
+Nama pelanggan: Budi
+Kode menu (1-10): 10
+Menu Lele Goreng + Nasi habis / stok tidak cukup.
+Kode menu (1-10): 3
+Jumlah porsi (1-12): 1
+Ditambahkan: Nasi Telur Dadar x1 = Rp13.000
+Tambah menu lain? (y/n): n
+Diambil berapa menit lagi (10-120): 20
+Metode bayar (1 QRIS, 2 Kupon, 3 Tunai): 2
+
+Pesanan berhasil dibuat.
+------------------------------------------------------------
+NOTA PESANAN - KEDAI JAKARTA 48
+------------------------------------------------------------
+No. Pesanan   : 051226-02
+Pelanggan     : Budi
+Diambil dalam : 20 menit
+  Nasi Telur Dadar x1 @Rp13.000 = Rp13.000
+Total bayar   : Rp13.000
+Metode bayar  : Kupon
+Status bayar  : Lunas
+Status pesanan: Menunggu
+------------------------------------------------------------
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 0
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 0
+Terima kasih, sampai jumpa.

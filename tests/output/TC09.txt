@@ -1,0 +1,161 @@
+==============================================
+   PRE-ORDER KEDAI JAKARTA 48 (06.00 - 15.00)
+==============================================
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 1
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 2
+
+=== BUAT PESANAN ===
+Nama pelanggan: Winda
+Kode menu (1-10): 1
+Jumlah porsi (1-10): 3
+Ditambahkan: Nasi Ayam Goreng x3 = Rp60.000
+Tambah menu lain? (y/n): n
+Diambil berapa menit lagi (10-120): 20
+Metode bayar (1 QRIS, 2 Kupon, 3 Tunai): 1
+
+Pesanan berhasil dibuat.
+------------------------------------------------------------
+NOTA PESANAN - KEDAI JAKARTA 48
+------------------------------------------------------------
+No. Pesanan   : 051226-01
+Pelanggan     : Winda
+Diambil dalam : 20 menit
+  Nasi Ayam Goreng x3 @Rp20.000 = Rp60.000
+Total bayar   : Rp60.000
+Metode bayar  : QRIS
+Status bayar  : Lunas
+Status pesanan: Menunggu
+------------------------------------------------------------
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 2
+
+=== BUAT PESANAN ===
+Nama pelanggan: Winda
+Kode menu (1-10): 8
+Jumlah porsi (1-8): 2
+Ditambahkan: Mie Goreng x2 = Rp30.000
+Tambah menu lain? (y/n): y
+Kode menu (1-10): 9
+Jumlah porsi (1-8): 1
+Ditambahkan: Nasi Goreng x1 = Rp17.000
+Tambah menu lain? (y/n): n
+Diambil berapa menit lagi (10-120): 30
+Metode bayar (1 QRIS, 2 Kupon, 3 Tunai): 3
+
+Pesanan berhasil dibuat.
+------------------------------------------------------------
+NOTA PESANAN - KEDAI JAKARTA 48
+------------------------------------------------------------
+No. Pesanan   : 051226-02
+Pelanggan     : Winda
+Diambil dalam : 30 menit
+  Mie Goreng x2 @Rp15.000 = Rp30.000
+  Nasi Goreng x1 @Rp17.000 = Rp17.000
+Total bayar   : Rp47.000
+Metode bayar  : Tunai
+Status bayar  : Belum Lunas
+Status pesanan: Menunggu
+------------------------------------------------------------
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 2
+
+=== BUAT PESANAN ===
+Nama pelanggan: Budi
+Kode menu (1-10): 3
+Jumlah porsi (1-12): 1
+Ditambahkan: Nasi Telur Dadar x1 = Rp13.000
+Tambah menu lain? (y/n): n
+Diambil berapa menit lagi (10-120): 15
+Metode bayar (1 QRIS, 2 Kupon, 3 Tunai): 2
+
+Pesanan berhasil dibuat.
+------------------------------------------------------------
+NOTA PESANAN - KEDAI JAKARTA 48
+------------------------------------------------------------
+No. Pesanan   : 051226-03
+Pelanggan     : Budi
+Diambil dalam : 15 menit
+  Nasi Telur Dadar x1 @Rp13.000 = Rp13.000
+Total bayar   : Rp13.000
+Metode bayar  : Kupon
+Status bayar  : Lunas
+Status pesanan: Menunggu
+------------------------------------------------------------
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 0
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 2
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 3
+
+=== REKAP PENJUALAN & STOK ===
+Total pesanan     : 3
+Aktif / Selesai   : 3 / 0
+Pelanggan unik    : 2
+Porsi terjual per menu:
+  Nasi Ayam Goreng: 3 porsi
+  Mie Goreng: 2 porsi
+  Nasi Goreng: 1 porsi
+  Nasi Telur Dadar: 1 porsi
+Omzet per metode bayar:
+  QRIS: Rp60.000
+  Kupon: Rp13.000
+  Tunai: Rp47.000
+Omzet total       : Rp120.000
+Sisa stok:
+  Nasi Ayam Goreng: 7
+  Nasi Ayam Bakar: 8
+  Nasi Telur Dadar: 11
+  Nasi Soto Ayam: 10
+  Nasi Rawon: 6
+  Nasi Pecel: 10
+  Nasi Rames: 10
+  Mie Goreng: 6
+  Nasi Goreng: 7
+  Lele Goreng + Nasi: 5
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 0
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 0
+Terima kasih, sampai jumpa.

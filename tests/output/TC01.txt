@@ -1,0 +1,21 @@
+==============================================
+   PRE-ORDER KEDAI JAKARTA 48 (06.00 - 15.00)
+==============================================
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 9
+Input tidak valid.
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): abc
+Input tidak valid.
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 0
+Terima kasih, sampai jumpa.

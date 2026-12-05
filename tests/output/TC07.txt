@@ -1,0 +1,124 @@
+==============================================
+   PRE-ORDER KEDAI JAKARTA 48 (06.00 - 15.00)
+==============================================
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 1
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 2
+
+=== BUAT PESANAN ===
+Nama pelanggan: Winda
+Kode menu (1-10): 1
+Jumlah porsi (1-10): 1
+Ditambahkan: Nasi Ayam Goreng x1 = Rp20.000
+Tambah menu lain? (y/n): n
+Diambil berapa menit lagi (10-120): 10
+Metode bayar (1 QRIS, 2 Kupon, 3 Tunai): 3
+
+Pesanan berhasil dibuat.
+------------------------------------------------------------
+NOTA PESANAN - KEDAI JAKARTA 48
+------------------------------------------------------------
+No. Pesanan   : 051226-01
+Pelanggan     : Winda
+Diambil dalam : 10 menit
+  Nasi Ayam Goreng x1 @Rp20.000 = Rp20.000
+Total bayar   : Rp20.000
+Metode bayar  : Tunai
+Status bayar  : Belum Lunas
+Status pesanan: Menunggu
+------------------------------------------------------------
+
+=== MENU PEMBELI ===
+1. Lihat menu
+2. Buat pesanan
+3. Cek pesanan
+0. Kembali
+Pilih (0-3): 0
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 2
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 1
+
+=== UPDATE STATUS PESANAN ===
+No. Pesanan: 051226-01
+Ubah status Menunggu -> Diproses? (y/n): y
+Status pesanan 051226-01 berhasil diubah menjadi Diproses.
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 1
+
+=== UPDATE STATUS PESANAN ===
+No. Pesanan: 051226-01
+Ubah status Diproses -> Siap Diambil? (y/n): y
+Status pesanan 051226-01 berhasil diubah menjadi Siap Diambil.
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 1
+
+=== UPDATE STATUS PESANAN ===
+No. Pesanan: 051226-01
+Ubah status Siap Diambil -> Selesai? (y/n): y
+Nama pengambil: Andi
+Nama tidak cocok dengan nama pemesan.
+Nama pengambil: winda
+Status pesanan 051226-01 berhasil diubah menjadi Selesai.
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 1
+
+=== UPDATE STATUS PESANAN ===
+No. Pesanan: 051226-01
+Status sudah Selesai, tidak bisa diubah lagi.
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 1
+
+=== UPDATE STATUS PESANAN ===
+No. Pesanan: 051226-99
+Pesanan tidak ditemukan.
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 0
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 0
+Terima kasih, sampai jumpa.

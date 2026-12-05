@@ -1,0 +1,31 @@
+==============================================
+   PRE-ORDER KEDAI JAKARTA 48 (06.00 - 15.00)
+==============================================
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 2
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 2
+
+=== DAFTAR PESANAN ===
+Belum ada pesanan.
+
+=== MENU PENJUAL ===
+1. Update status pesanan
+2. Daftar pesanan
+3. Rekap & stok
+0. Kembali
+Pilih (0-3): 0
+
+1. Pembeli
+2. Penjual
+0. Keluar
+Pilih peran (0-2): 0
+Terima kasih, sampai jumpa.
