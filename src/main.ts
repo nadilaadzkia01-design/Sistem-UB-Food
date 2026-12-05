@@ -1,5 +1,6 @@
 // Program Pre-Order Makanan - Kedai Jakarta 48
 // Dijalankan lewat terminal. Alur program mengikuti flowchart pada laporan.
+//comit alya 
 
 import * as readline from "readline";
 
