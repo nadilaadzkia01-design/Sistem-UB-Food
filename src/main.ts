@@ -36,16 +36,16 @@ interface Pesanan {
 // ===================== DATA AWAL =====================
 // Kedai punya 10 menu makanan dengan harga Rp13.000 - Rp25.000
 const daftarMenu: Menu[] = [
-  { kode: 1, nama: "Soto Betawi", harga: 25000, stok: 10 },
-  { kode: 2, nama: "Soto Mie Bogor", harga: 15000, stok: 8 },
-  { kode: 3, nama: "Laksa Ayam Betawi", harga: 17000, stok: 12 },
-  { kode: 4, nama: "Gado-gado Biasa", harga: 14000, stok: 10 },
-  { kode: 5, nama: "Gado-gado Telur", harga: 17000, stok: 6 },
+  { kode: 1, nama: "Soto Betawi", harga: 25000, stok: 15 },
+  { kode: 2, nama: "Soto Mie Bogor", harga: 15000, stok: 10 },
+  { kode: 3, nama: "Laksa Ayam Betawi", harga: 17000, stok: 10 },
+  { kode: 4, nama: "Gado-gado Biasa", harga: 14000, stok: 12 },
+  { kode: 5, nama: "Gado-gado Telur", harga: 17000, stok: 13 },
   { kode: 6, nama: "Ketoprak Biasa", harga: 13000, stok: 10 },
   { kode: 7, nama: "Ketoprak Telur", harga: 16000, stok: 10 },
-  { kode: 8, nama: "Nasi Gonjes Daging", harga: 19000, stok: 8 },
-  { kode: 9, nama: "Nasi Gonjes Ayam", harga: 18000, stok: 8 },
-  { kode: 10, nama: "Nasi Gonjes Cumi", harga: 18000, stok: 5 },
+  { kode: 8, nama: "Nasi Gonjes Daging", harga: 19000, stok: 14 },
+  { kode: 9, nama: "Nasi Gonjes Ayam", harga: 18000, stok: 20 },
+  { kode: 10, nama: "Nasi Gonjes Cumi", harga: 18000, stok: 12 },
 ];
 
 const urutanStatus: Status[] = ["Menunggu", "Diproses", "Siap Diambil", "Selesai"];
