@@ -43,8 +43,8 @@ const daftarMenu: Menu[] = [
   { kode: 6, nama: "Ketoprak Biasa", harga: 13000, stok: 10 },
   { kode: 7, nama: "Ketoprak Telur", harga: 16000, stok: 10 },
   { kode: 8, nama: "Nasi Gonjes Daging", harga: 19000, stok: 14 },
-  { kode: 9, nama: "Nasi Gonjes Ayam", harga: 20000, stok: 20 },
-  { kode: 10, nama: "Nasi Gonjes Cumi", harga: 20000, stok: 12 },
+  { kode: 9, nama: "Nasi Gonjes Ayam", harga: 18000, stok: 20 },
+  { kode: 10, nama: "Nasi Gonjes Cumi", harga: 18000, stok: 12 },
 ];
 
 const urutanStatus: Status[] = [
