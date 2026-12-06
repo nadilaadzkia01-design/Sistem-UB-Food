@@ -34,7 +34,7 @@ interface Pesanan {
 
 // ===================== DATA AWAL =====================
 const daftarMenu: Menu[] = [
-  { kode: 1, nama: "Soto Betawi", harga: 25000, stok: 16 },
+  { kode: 1, nama: "Soto Betawi", harga: 25000, stok: 17 },
   { kode: 2, nama: "Soto Mie Bogor", harga: 15000, stok: 10 },
   { kode: 3, nama: "Laksa Ayam Betawi", harga: 17000, stok: 10 },
   { kode: 4, nama: "Gado-gado Biasa", harga: 14000, stok: 12 },
